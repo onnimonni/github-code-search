@@ -1,0 +1,4 @@
+dist/
+github-code-search
+.devenv/
+.devenv.flake.nix
